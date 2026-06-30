@@ -1,0 +1,22 @@
+{
+  "name": "qe-playwright-assessment",
+  "version": "1.0.0",
+  "description": "QE Assessment - Cucumber BDD with Playwright",
+  "scripts": {
+    "test": "npx cucumber-js",
+    "test:task1": "npx cucumber-js tests/features/task1-locators.feature",
+    "test:task2": "npx cucumber-js tests/features/task2-ui-components.feature",
+    "test:task3": "npx cucumber-js tests/features/task3-e2e-flow.feature",
+    "test:task4": "npx cucumber-js tests/features/task4-api.feature",
+    "test:task5": "npx cucumber-js tests/features/task5-bug-hunt.feature",
+    "test:task6": "npx cucumber-js tests/features/task6-api-ui.feature",
+    "codegen": "npx playwright codegen",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@cucumber/cucumber": "^11.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.0"
+  }
+}
